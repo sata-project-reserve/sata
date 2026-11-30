@@ -1,6 +1,6 @@
 # SATA Reserve Token Reply Conversion Brief
 
-Generated: 2026-11-30T00:13:45.998Z
+Generated: 2026-11-30T07:01:44.791Z
 Reserve: 0 sats confirmed, 1000000000 sats remaining.
 
 ## Boundary

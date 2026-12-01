@@ -1,14 +1,14 @@
 {
   "project": "SATA Reserve Token",
   "mode": "chairman-gated-settlement-options-brief",
-  "generatedAtUtc": "2026-11-30T22:33:40.613Z",
+  "generatedAtUtc": "2026-12-01T01:27:13.049Z",
   "reserve": {
     "confirmedSats": "0",
     "confirmedBtc": "0",
     "targetSats": "1000000000",
     "remainingSats": "1000000000",
     "remainingBtc": "10",
-    "latestReportGeneratedAtUtc": "2026-11-30T07:01:43.700Z"
+    "latestReportGeneratedAtUtc": "2026-12-01T01:27:12.680Z"
   },
   "currencyPreference": [
     "BTC",

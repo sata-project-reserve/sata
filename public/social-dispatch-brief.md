@@ -1,6 +1,6 @@
 # SATA Reserve Token Social Dispatch Brief
 
-Generated: 2026-12-01T11:48:58.622Z
+Generated: 2026-12-02T10:24:53.423Z
 Account: @SATAReserve
 
 ## Boundary

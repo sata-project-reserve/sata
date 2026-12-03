@@ -1,6 +1,6 @@
 # SATA Reserve Token Outreach Dispatch Brief
 
-Generated: 2026-12-02T10:51:36.863Z
+Generated: 2026-12-03T13:23:23.706Z
 Reserve: 0 sats confirmed, 1000000000 sats remaining.
 
 ## Boundary

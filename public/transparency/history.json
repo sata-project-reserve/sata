@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "SATA Reserve Token",
   "purpose": "Append-only material-state ledger for reserve, distribution, liquidity, and metadata changes.",
-  "generatedAtUtc": "2026-12-06T06:31:34.341Z",
+  "generatedAtUtc": "2026-12-06T20:03:35.067Z",
   "latestStateHash": "9cbefcfa638a026fe323549b4d4631dce60e030181eb744de9ee75a5044a5fa8",
   "entries": [
     {

@@ -1,6 +1,6 @@
 # SATA Reserve Token Settlement Options Brief
 
-Generated: 2026-12-11T03:26:13.016Z
+Generated: 2026-12-11T05:32:30.629Z
 Reserve: 0 sats confirmed, 1000000000 sats remaining.
 
 ## Boundary

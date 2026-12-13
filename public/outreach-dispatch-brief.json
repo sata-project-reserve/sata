@@ -1,14 +1,14 @@
 {
   "project": "SATA Reserve Token",
   "mode": "manual-outreach-dispatch-brief",
-  "generatedAtUtc": "2026-12-13T02:53:44.012Z",
+  "generatedAtUtc": "2026-12-13T04:03:55.292Z",
   "reserve": {
     "confirmedSats": "0",
     "confirmedBtc": "0",
     "targetSats": "1000000000",
     "remainingSats": "1000000000",
     "remainingBtc": "10",
-    "latestReportGeneratedAtUtc": "2026-12-12T05:27:32.539Z"
+    "latestReportGeneratedAtUtc": "2026-12-13T04:03:54.995Z"
   },
   "maxManualSends": 5,
   "readyManualSendCount": 30,

@@ -1,6 +1,6 @@
 # SATA Reserve Token Sats Target Plan
 
-Generated: 2026-12-13T02:53:45.032Z
+Generated: 2026-12-13T04:03:44.397Z
 BTC/USD assumption: 100000
 Reserve allocation assumption: 70%
 

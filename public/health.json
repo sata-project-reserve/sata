@@ -1,9 +1,9 @@
 {
   "status": "ok",
   "project": "SATA Reserve Token",
-  "generatedAtUtc": "2026-12-16T05:43:29.785Z",
-  "latestReportGeneratedAtUtc": "2026-12-16T05:43:29.066Z",
-  "sourceCommit": "8a1b136d0c872f3c498aadee51a85142f303effd",
+  "generatedAtUtc": "2026-12-16T20:54:37.411Z",
+  "latestReportGeneratedAtUtc": "2026-12-16T20:54:37.042Z",
+  "sourceCommit": "90fc079aa96eb959eba1b225d8bfdba774f36f3b",
   "canonicalTransparencyUrl": "https://sata-project-reserve.github.io/sata/transparency",
   "latestJson": "https://sata-project-reserve.github.io/sata/transparency/latest.json",
   "historyJson": "https://sata-project-reserve.github.io/sata/transparency/history.json",

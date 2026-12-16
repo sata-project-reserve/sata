@@ -1,14 +1,14 @@
 {
   "project": "SATA Reserve Token",
   "mode": "chairman-gated-reply-conversion-brief",
-  "generatedAtUtc": "2026-12-16T12:23:36.281Z",
+  "generatedAtUtc": "2026-12-16T20:54:37.430Z",
   "reserve": {
     "confirmedSats": "0",
     "confirmedBtc": "0",
     "targetSats": "1000000000",
     "remainingSats": "1000000000",
     "remainingBtc": "10",
-    "latestReportGeneratedAtUtc": "2026-12-16T05:43:29.066Z"
+    "latestReportGeneratedAtUtc": "2026-12-16T20:54:37.042Z"
   },
   "counts": {
     "outreachApprovedProspects": "30",
